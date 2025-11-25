@@ -280,6 +280,7 @@ body {
     .section h2 {
         font-size: 2rem;
     }
+}
 .siames {
     background-image: url('https://www.purina.es/sites/default/files/styles/ttt_image_510/public/2024-02/sitesdefaultfilesstylessquare_medium_440x440public2022-06Siamese201.jpg?itok=j9A2IvjN');
 }
@@ -290,5 +291,4 @@ body {
 
 .maine-coon {
     background-image: url('https://www.purina.es/sites/default/files/styles/ttt_image_510/public/2024-02/sitesdefaultfilesstylessquare_medium_440x440public2022-06Maine-Coon-Cat.jpg?itok=6_sYilZv');
-}
 }
